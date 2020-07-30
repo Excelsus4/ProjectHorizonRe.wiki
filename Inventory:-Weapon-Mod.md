@@ -6,7 +6,9 @@
 ### 5. Barrel
 ### 6. Handguard
 ### 7. Underbarrel
+전방 손잡이
 ### 8. Sidebarrel
+레이저사이트 같은 추가 명중률 보정 부착물
 ### 9. Nozzle
 ### 10. Scope
 상단 피카티니 레일
