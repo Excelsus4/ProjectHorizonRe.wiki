@@ -28,6 +28,7 @@ LowerLeg_S
 Foot_S
 
 # EquipmentVisual
+128×128픽셀 규격의 스프라이트 시트를 이용
 ## Part
 렌더할 파츠 위치
 ## Visual
