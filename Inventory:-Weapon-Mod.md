@@ -9,9 +9,11 @@
 ### 8. Sidebarrel
 ### 9. Nozzle
 ### 10. Scope
+상단 피카티니 레일
 ### 11. Flare
 실제로 존재하는 무기 파츠는 아니지만 총구의 위치를 조정하기 위해 매트릭스에서 사용됨
 ### 12. Mount
+러시아 총기류에 있는 사이드 스코프 마운트, 도브테일 같은 파츠용
 
 # Upgrade
 모든 업그레이드 관련 사항은 ProjectHorizon.WeaponNInventory패키지의 UpgradeInterpreter.cs에서 처리
