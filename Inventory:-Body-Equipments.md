@@ -7,25 +7,24 @@
 ### 6. Boots
 
 # Visuals
-Head
-
-Shoulder_S
-
-Thorax
-
-Thorax_O
-
-Stomach
-
-UpperArm_S
-
-LowerArm_S
-
-UpperLeg_S
-
-LowerLeg_S
-
-Foot_S
+### Head
+71
+### Shoulder_S
+### Thorax
+65
+### Thorax_O
+### Stomach
+60
+### UpperArm_S
+L 80 R 30
+### LowerArm_S
+L 99 R 35
+### UpperLeg_S
+L 50 R 40
+### LowerLeg_S
+L 53 R 43
+### Foot_S
+L 56 R 46
 
 # EquipmentVisual
 128×128픽셀 규격의 스프라이트 시트를 이용
